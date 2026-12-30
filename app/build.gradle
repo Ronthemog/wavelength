@@ -2,5 +2,5 @@ plugins { id 'com.android.application' version '8.5.2' }
 android {
   namespace 'com.wavelength.player'
   compileSdk 34
-  defaultConfig { applicationId 'com.wavelength.player'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+  defaultConfig { applicationId 'com.wavelength.player'; minSdk 29; targetSdk 34; versionCode 1; versionName '1.0' }
 }
